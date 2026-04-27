@@ -1,0 +1,17 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 27 Apr 2026 22:00:22 at https://html.themehour.net/tourm/demo/home-travel.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://html.themehour.net/tourm/demo/home-travel.html -O1 "D:\LARAIB_2" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+22:04:55	Error: 	"Not Found" (404) at link https://html.themehour.net/tourm/demo/home-traveler.html (from https://html.themehour.net/tourm/demo/home-travel.html)
+22:04:57	Error: 	"Not Found" (404) at link https://html.themehour.net/tourm/demo/assets/css/2218.jpg (from https://html.themehour.net/tourm/demo/assets/css/style.css)
+22:04:57	Error: 	"Not Found" (404) at link https://html.themehour.net/tourm/demo/+256214203215 (from https://html.themehour.net/tourm/demo/blog-details.html)
+22:04:57	Error: 	"Not Found" (404) at link https://html.themehour.net/tourm/demo/shop-detailis.html (from https://html.themehour.net/tourm/demo/cart.html)
+22:04:57	Error: 	"Not Found" (404) at link https://html.themehour.net/tourm/demo/team-details.html (from https://html.themehour.net/tourm/demo/tour-guider-details.html)
+22:04:58	Error: 	"Not Found" (404) at link https://html.themehour.net/tourm/demo/team.html (from https://html.themehour.net/tourm/demo/home-travel-agency.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 4 minutes 36 seconds : 935 links scanned, 928 files written (90235662 bytes overall) [83233372 bytes received at 301570 bytes/sec], 11200836 bytes transferred using HTTP compression in 189 files, ratio 34%, 33.3 requests per connection
+(6 errors, 0 warnings, 0 messages)
